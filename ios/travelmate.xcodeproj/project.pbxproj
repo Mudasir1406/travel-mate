@@ -12,6 +12,60 @@
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		C959C8CE2E4E29DCA256762F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		3AFC5C0AB4A0446E85E61723 /* Inter_18pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5C03C6E105AF4333B9C7817A /* Inter_18pt-Black.ttf */; };
+		68CD9B8EDBAC43E8B25B8CD3 /* Inter_18pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C15D08DF07964FD0AEDF14F9 /* Inter_18pt-BlackItalic.ttf */; };
+		EC61F34E1D104CD5976B0BDB /* Inter_18pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 854419D486714A219902C392 /* Inter_18pt-Bold.ttf */; };
+		BA2B23C21DCD4A7EAB426981 /* Inter_18pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7F1B1F4C62534BBA8DEF031B /* Inter_18pt-BoldItalic.ttf */; };
+		ED5F9B399211407A914D7ECB /* Inter_18pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 19DB5D1C64904AD7AB5CAAA3 /* Inter_18pt-ExtraBold.ttf */; };
+		5D46C88E23154C62B5D5D312 /* Inter_18pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0AD484C6230B404BA83E2DC9 /* Inter_18pt-ExtraBoldItalic.ttf */; };
+		EA11BB400C7B4127A341F1E0 /* Inter_18pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2DC65CF9A26546EF98379C4A /* Inter_18pt-ExtraLight.ttf */; };
+		A25B729B27C34F6192EF72EE /* Inter_18pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CB3E3964E1B441B7B298F5B6 /* Inter_18pt-ExtraLightItalic.ttf */; };
+		65A4EB2111B341E196CC7426 /* Inter_18pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2B8E9A7DA20C4BB3A853B8F4 /* Inter_18pt-Italic.ttf */; };
+		198438AD77B14CB28A779349 /* Inter_18pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5E25D4FAB7D44E1BB7DA35E1 /* Inter_18pt-Light.ttf */; };
+		073F62AF3F1C4AACA583563E /* Inter_18pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D2FBEE1AAAC348E7B853C98B /* Inter_18pt-LightItalic.ttf */; };
+		E4BD2B230D4E4067BD566551 /* Inter_18pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E8B945A1A42F4BA180E8BD46 /* Inter_18pt-Medium.ttf */; };
+		4DE5177B6A3348229CF299E0 /* Inter_18pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A79DC3A1ED7E434C896A3195 /* Inter_18pt-MediumItalic.ttf */; };
+		327664449404426988A3EA87 /* Inter_18pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 742636DA9783465D9B2CB1B6 /* Inter_18pt-Regular.ttf */; };
+		D7E03BD9C753422AA23F8CF5 /* Inter_18pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 75448922AA3A4C11B626C80E /* Inter_18pt-SemiBold.ttf */; };
+		8F8F2D7AEEAB4BD796CF5705 /* Inter_18pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A63BB9AB84174BA385CB3E41 /* Inter_18pt-SemiBoldItalic.ttf */; };
+		2528C71EA0024AA5AC27557E /* Inter_18pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1807BEA30C784F959B45D4E0 /* Inter_18pt-Thin.ttf */; };
+		CD9F6CF2BD26480D9A139A7F /* Inter_18pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DA5DEA587EB0496DADA75D79 /* Inter_18pt-ThinItalic.ttf */; };
+		99726AE9B8FE4AEEBB50D6A5 /* Inter_24pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 97F2486BABE34AD7B2FE914D /* Inter_24pt-Black.ttf */; };
+		E0231F44E44E420590F1691D /* Inter_24pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 94DFD0F70CC4410DB1888167 /* Inter_24pt-BlackItalic.ttf */; };
+		0F6D7435A4A6409FB039A78A /* Inter_24pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2E480F5EE6084AE5A5470E94 /* Inter_24pt-Bold.ttf */; };
+		CC6781B8C70441E2985B9A33 /* Inter_24pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 363295D2C6FD459A939E0003 /* Inter_24pt-BoldItalic.ttf */; };
+		5434105FA2AB4A26AD7B4B42 /* Inter_24pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9FAB575CE45F4F808BD073B1 /* Inter_24pt-ExtraBold.ttf */; };
+		E434DF25677D4012858ACF4E /* Inter_24pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 44C011BB3B8D4CA29B035005 /* Inter_24pt-ExtraBoldItalic.ttf */; };
+		926C590F669F4073BA85F269 /* Inter_24pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B876A7257A8B42E6A1897051 /* Inter_24pt-ExtraLight.ttf */; };
+		553067F5A5494E5E92D6AE9B /* Inter_24pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 356F68DD9FE04896AF34CCE8 /* Inter_24pt-ExtraLightItalic.ttf */; };
+		ED305C74C04246FE84DBE96A /* Inter_24pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2A58C4A298FF445882563B42 /* Inter_24pt-Italic.ttf */; };
+		B0058944EE5340A8B4D6ED16 /* Inter_24pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 34117E0BC1C04200B3A97AF5 /* Inter_24pt-Light.ttf */; };
+		9F07544B5C1E44D982FEE5FD /* Inter_24pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E589E3261A894CC8BFD806C4 /* Inter_24pt-LightItalic.ttf */; };
+		B5FBE17084EE4C50BCF7CA75 /* Inter_24pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E398868D3CFA4ACF9B4DE176 /* Inter_24pt-Medium.ttf */; };
+		C50DDAC35B984DDC9B047F93 /* Inter_24pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4AA21CC710B74E668CEA5535 /* Inter_24pt-MediumItalic.ttf */; };
+		0A7957CBFD6C4AF3AF40E027 /* Inter_24pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 455311227FFF4938B8421904 /* Inter_24pt-Regular.ttf */; };
+		1F092E29F5B14BE2B4A9E3CB /* Inter_24pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A167B086724A41F482B21F1D /* Inter_24pt-SemiBold.ttf */; };
+		ACAC0B768EDC4F8E97219ED0 /* Inter_24pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D74AF7F9E9B642A0BFD07713 /* Inter_24pt-SemiBoldItalic.ttf */; };
+		00B2BFDA0234436799BD4BB4 /* Inter_24pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2EDD0A86C0A04FDB9684F75A /* Inter_24pt-Thin.ttf */; };
+		50712144FD38441BA4DD7402 /* Inter_24pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 661AEA2DF1B44512B3922871 /* Inter_24pt-ThinItalic.ttf */; };
+		B2FDC287BE1743EFB762BA78 /* Inter_28pt-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 877008FAFED74D10B367FB04 /* Inter_28pt-Black.ttf */; };
+		317071CDE37B4F29B7736B09 /* Inter_28pt-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 05F48BAA02A840569AF27DC4 /* Inter_28pt-BlackItalic.ttf */; };
+		DBAB4D9F5646445787B797EB /* Inter_28pt-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FE42911C0BA6418C91FC8CAF /* Inter_28pt-Bold.ttf */; };
+		51802F8CEDB442D39914C859 /* Inter_28pt-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D3A175CA90204EBC8D318CF0 /* Inter_28pt-BoldItalic.ttf */; };
+		7A9E445823224FE0B63D4FF3 /* Inter_28pt-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A644B476D4BB4295A8AC08D1 /* Inter_28pt-ExtraBold.ttf */; };
+		7008C5B8C5C14A6E9652E082 /* Inter_28pt-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 086AE2702444452A9269B4DC /* Inter_28pt-ExtraBoldItalic.ttf */; };
+		6983413544254856B4B45998 /* Inter_28pt-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C8BCA90FDA6247F38857BFB4 /* Inter_28pt-ExtraLight.ttf */; };
+		4A9CB8403BA7491BA83E5178 /* Inter_28pt-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7854C41F84834C45A00847D3 /* Inter_28pt-ExtraLightItalic.ttf */; };
+		4FFD8E1DB4A746AFA9C4A353 /* Inter_28pt-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D06733204D4047529100BFD9 /* Inter_28pt-Italic.ttf */; };
+		0EAAB9D7880B4D508933C53E /* Inter_28pt-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 48B86BB67417429781B4F333 /* Inter_28pt-Light.ttf */; };
+		FD2B4FF962C74D3FBFC03545 /* Inter_28pt-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4D1EAFB7FA0A46FFBD0F94B5 /* Inter_28pt-LightItalic.ttf */; };
+		46508607101A4F609C615189 /* Inter_28pt-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28B811D5DAEA4016A6D34C7A /* Inter_28pt-Medium.ttf */; };
+		AF91C697BE324F4199FB8D15 /* Inter_28pt-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C7D050A2B56F447D89E847EE /* Inter_28pt-MediumItalic.ttf */; };
+		AC1CF9D05E234B02B1F01CBC /* Inter_28pt-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C17B5AD025FE48ADA3F4723A /* Inter_28pt-Regular.ttf */; };
+		2A4C3C5738C244CDAB09F3A4 /* Inter_28pt-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = AEA6C1B8031E47D582216E14 /* Inter_28pt-SemiBold.ttf */; };
+		2C376C1385B54D2E85538C6C /* Inter_28pt-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6E1852945DBF4D01BA8AF800 /* Inter_28pt-SemiBoldItalic.ttf */; };
+		37B2E0DF89434AD8823F00B0 /* Inter_28pt-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E5073F30B3504C728408BB85 /* Inter_28pt-Thin.ttf */; };
+		07321349EECB4862B6EBC6D9 /* Inter_28pt-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B59A921BD01F429C8C83FBB5 /* Inter_28pt-ThinItalic.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -25,6 +79,60 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = travelmate/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = travelmate/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		5C03C6E105AF4333B9C7817A /* Inter_18pt-Black.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Black.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C15D08DF07964FD0AEDF14F9 /* Inter_18pt-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-BlackItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		854419D486714A219902C392 /* Inter_18pt-Bold.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Bold.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7F1B1F4C62534BBA8DEF031B /* Inter_18pt-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-BoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		19DB5D1C64904AD7AB5CAAA3 /* Inter_18pt-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraBold.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0AD484C6230B404BA83E2DC9 /* Inter_18pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraBoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2DC65CF9A26546EF98379C4A /* Inter_18pt-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraLight.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CB3E3964E1B441B7B298F5B6 /* Inter_18pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ExtraLightItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2B8E9A7DA20C4BB3A853B8F4 /* Inter_18pt-Italic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Italic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5E25D4FAB7D44E1BB7DA35E1 /* Inter_18pt-Light.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Light.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D2FBEE1AAAC348E7B853C98B /* Inter_18pt-LightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-LightItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E8B945A1A42F4BA180E8BD46 /* Inter_18pt-Medium.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Medium.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A79DC3A1ED7E434C896A3195 /* Inter_18pt-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-MediumItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		742636DA9783465D9B2CB1B6 /* Inter_18pt-Regular.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Regular.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		75448922AA3A4C11B626C80E /* Inter_18pt-SemiBold.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-SemiBold.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A63BB9AB84174BA385CB3E41 /* Inter_18pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-SemiBoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1807BEA30C784F959B45D4E0 /* Inter_18pt-Thin.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-Thin.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		DA5DEA587EB0496DADA75D79 /* Inter_18pt-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Inter_18pt-ThinItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_18pt-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		97F2486BABE34AD7B2FE914D /* Inter_24pt-Black.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Black.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		94DFD0F70CC4410DB1888167 /* Inter_24pt-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-BlackItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2E480F5EE6084AE5A5470E94 /* Inter_24pt-Bold.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Bold.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		363295D2C6FD459A939E0003 /* Inter_24pt-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-BoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9FAB575CE45F4F808BD073B1 /* Inter_24pt-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraBold.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		44C011BB3B8D4CA29B035005 /* Inter_24pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraBoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B876A7257A8B42E6A1897051 /* Inter_24pt-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraLight.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		356F68DD9FE04896AF34CCE8 /* Inter_24pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ExtraLightItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2A58C4A298FF445882563B42 /* Inter_24pt-Italic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Italic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		34117E0BC1C04200B3A97AF5 /* Inter_24pt-Light.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Light.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E589E3261A894CC8BFD806C4 /* Inter_24pt-LightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-LightItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E398868D3CFA4ACF9B4DE176 /* Inter_24pt-Medium.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Medium.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4AA21CC710B74E668CEA5535 /* Inter_24pt-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-MediumItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		455311227FFF4938B8421904 /* Inter_24pt-Regular.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Regular.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A167B086724A41F482B21F1D /* Inter_24pt-SemiBold.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-SemiBold.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D74AF7F9E9B642A0BFD07713 /* Inter_24pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-SemiBoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2EDD0A86C0A04FDB9684F75A /* Inter_24pt-Thin.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-Thin.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		661AEA2DF1B44512B3922871 /* Inter_24pt-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Inter_24pt-ThinItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_24pt-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		877008FAFED74D10B367FB04 /* Inter_28pt-Black.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Black.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		05F48BAA02A840569AF27DC4 /* Inter_28pt-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-BlackItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FE42911C0BA6418C91FC8CAF /* Inter_28pt-Bold.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Bold.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D3A175CA90204EBC8D318CF0 /* Inter_28pt-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-BoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A644B476D4BB4295A8AC08D1 /* Inter_28pt-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraBold.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		086AE2702444452A9269B4DC /* Inter_28pt-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraBoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C8BCA90FDA6247F38857BFB4 /* Inter_28pt-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraLight.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7854C41F84834C45A00847D3 /* Inter_28pt-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ExtraLightItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D06733204D4047529100BFD9 /* Inter_28pt-Italic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Italic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		48B86BB67417429781B4F333 /* Inter_28pt-Light.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Light.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		4D1EAFB7FA0A46FFBD0F94B5 /* Inter_28pt-LightItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-LightItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		28B811D5DAEA4016A6D34C7A /* Inter_28pt-Medium.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Medium.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C7D050A2B56F447D89E847EE /* Inter_28pt-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-MediumItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C17B5AD025FE48ADA3F4723A /* Inter_28pt-Regular.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Regular.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AEA6C1B8031E47D582216E14 /* Inter_28pt-SemiBold.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-SemiBold.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6E1852945DBF4D01BA8AF800 /* Inter_28pt-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-SemiBoldItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E5073F30B3504C728408BB85 /* Inter_28pt-Thin.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-Thin.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B59A921BD01F429C8C83FBB5 /* Inter_28pt-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Inter_28pt-ThinItalic.ttf"; path = "../assets/fonts/Inter/static/Inter_28pt-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +183,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				595F910D3CC741C8B6FCE0C5 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -97,6 +206,68 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		595F910D3CC741C8B6FCE0C5 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				5C03C6E105AF4333B9C7817A /* Inter_18pt-Black.ttf */,
+				C15D08DF07964FD0AEDF14F9 /* Inter_18pt-BlackItalic.ttf */,
+				854419D486714A219902C392 /* Inter_18pt-Bold.ttf */,
+				7F1B1F4C62534BBA8DEF031B /* Inter_18pt-BoldItalic.ttf */,
+				19DB5D1C64904AD7AB5CAAA3 /* Inter_18pt-ExtraBold.ttf */,
+				0AD484C6230B404BA83E2DC9 /* Inter_18pt-ExtraBoldItalic.ttf */,
+				2DC65CF9A26546EF98379C4A /* Inter_18pt-ExtraLight.ttf */,
+				CB3E3964E1B441B7B298F5B6 /* Inter_18pt-ExtraLightItalic.ttf */,
+				2B8E9A7DA20C4BB3A853B8F4 /* Inter_18pt-Italic.ttf */,
+				5E25D4FAB7D44E1BB7DA35E1 /* Inter_18pt-Light.ttf */,
+				D2FBEE1AAAC348E7B853C98B /* Inter_18pt-LightItalic.ttf */,
+				E8B945A1A42F4BA180E8BD46 /* Inter_18pt-Medium.ttf */,
+				A79DC3A1ED7E434C896A3195 /* Inter_18pt-MediumItalic.ttf */,
+				742636DA9783465D9B2CB1B6 /* Inter_18pt-Regular.ttf */,
+				75448922AA3A4C11B626C80E /* Inter_18pt-SemiBold.ttf */,
+				A63BB9AB84174BA385CB3E41 /* Inter_18pt-SemiBoldItalic.ttf */,
+				1807BEA30C784F959B45D4E0 /* Inter_18pt-Thin.ttf */,
+				DA5DEA587EB0496DADA75D79 /* Inter_18pt-ThinItalic.ttf */,
+				97F2486BABE34AD7B2FE914D /* Inter_24pt-Black.ttf */,
+				94DFD0F70CC4410DB1888167 /* Inter_24pt-BlackItalic.ttf */,
+				2E480F5EE6084AE5A5470E94 /* Inter_24pt-Bold.ttf */,
+				363295D2C6FD459A939E0003 /* Inter_24pt-BoldItalic.ttf */,
+				9FAB575CE45F4F808BD073B1 /* Inter_24pt-ExtraBold.ttf */,
+				44C011BB3B8D4CA29B035005 /* Inter_24pt-ExtraBoldItalic.ttf */,
+				B876A7257A8B42E6A1897051 /* Inter_24pt-ExtraLight.ttf */,
+				356F68DD9FE04896AF34CCE8 /* Inter_24pt-ExtraLightItalic.ttf */,
+				2A58C4A298FF445882563B42 /* Inter_24pt-Italic.ttf */,
+				34117E0BC1C04200B3A97AF5 /* Inter_24pt-Light.ttf */,
+				E589E3261A894CC8BFD806C4 /* Inter_24pt-LightItalic.ttf */,
+				E398868D3CFA4ACF9B4DE176 /* Inter_24pt-Medium.ttf */,
+				4AA21CC710B74E668CEA5535 /* Inter_24pt-MediumItalic.ttf */,
+				455311227FFF4938B8421904 /* Inter_24pt-Regular.ttf */,
+				A167B086724A41F482B21F1D /* Inter_24pt-SemiBold.ttf */,
+				D74AF7F9E9B642A0BFD07713 /* Inter_24pt-SemiBoldItalic.ttf */,
+				2EDD0A86C0A04FDB9684F75A /* Inter_24pt-Thin.ttf */,
+				661AEA2DF1B44512B3922871 /* Inter_24pt-ThinItalic.ttf */,
+				877008FAFED74D10B367FB04 /* Inter_28pt-Black.ttf */,
+				05F48BAA02A840569AF27DC4 /* Inter_28pt-BlackItalic.ttf */,
+				FE42911C0BA6418C91FC8CAF /* Inter_28pt-Bold.ttf */,
+				D3A175CA90204EBC8D318CF0 /* Inter_28pt-BoldItalic.ttf */,
+				A644B476D4BB4295A8AC08D1 /* Inter_28pt-ExtraBold.ttf */,
+				086AE2702444452A9269B4DC /* Inter_28pt-ExtraBoldItalic.ttf */,
+				C8BCA90FDA6247F38857BFB4 /* Inter_28pt-ExtraLight.ttf */,
+				7854C41F84834C45A00847D3 /* Inter_28pt-ExtraLightItalic.ttf */,
+				D06733204D4047529100BFD9 /* Inter_28pt-Italic.ttf */,
+				48B86BB67417429781B4F333 /* Inter_28pt-Light.ttf */,
+				4D1EAFB7FA0A46FFBD0F94B5 /* Inter_28pt-LightItalic.ttf */,
+				28B811D5DAEA4016A6D34C7A /* Inter_28pt-Medium.ttf */,
+				C7D050A2B56F447D89E847EE /* Inter_28pt-MediumItalic.ttf */,
+				C17B5AD025FE48ADA3F4723A /* Inter_28pt-Regular.ttf */,
+				AEA6C1B8031E47D582216E14 /* Inter_28pt-SemiBold.ttf */,
+				6E1852945DBF4D01BA8AF800 /* Inter_28pt-SemiBoldItalic.ttf */,
+				E5073F30B3504C728408BB85 /* Inter_28pt-Thin.ttf */,
+				B59A921BD01F429C8C83FBB5 /* Inter_28pt-ThinItalic.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -161,6 +332,60 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				C959C8CE2E4E29DCA256762F /* PrivacyInfo.xcprivacy in Resources */,
+				3AFC5C0AB4A0446E85E61723 /* Inter_18pt-Black.ttf in Resources */,
+				68CD9B8EDBAC43E8B25B8CD3 /* Inter_18pt-BlackItalic.ttf in Resources */,
+				EC61F34E1D104CD5976B0BDB /* Inter_18pt-Bold.ttf in Resources */,
+				BA2B23C21DCD4A7EAB426981 /* Inter_18pt-BoldItalic.ttf in Resources */,
+				ED5F9B399211407A914D7ECB /* Inter_18pt-ExtraBold.ttf in Resources */,
+				5D46C88E23154C62B5D5D312 /* Inter_18pt-ExtraBoldItalic.ttf in Resources */,
+				EA11BB400C7B4127A341F1E0 /* Inter_18pt-ExtraLight.ttf in Resources */,
+				A25B729B27C34F6192EF72EE /* Inter_18pt-ExtraLightItalic.ttf in Resources */,
+				65A4EB2111B341E196CC7426 /* Inter_18pt-Italic.ttf in Resources */,
+				198438AD77B14CB28A779349 /* Inter_18pt-Light.ttf in Resources */,
+				073F62AF3F1C4AACA583563E /* Inter_18pt-LightItalic.ttf in Resources */,
+				E4BD2B230D4E4067BD566551 /* Inter_18pt-Medium.ttf in Resources */,
+				4DE5177B6A3348229CF299E0 /* Inter_18pt-MediumItalic.ttf in Resources */,
+				327664449404426988A3EA87 /* Inter_18pt-Regular.ttf in Resources */,
+				D7E03BD9C753422AA23F8CF5 /* Inter_18pt-SemiBold.ttf in Resources */,
+				8F8F2D7AEEAB4BD796CF5705 /* Inter_18pt-SemiBoldItalic.ttf in Resources */,
+				2528C71EA0024AA5AC27557E /* Inter_18pt-Thin.ttf in Resources */,
+				CD9F6CF2BD26480D9A139A7F /* Inter_18pt-ThinItalic.ttf in Resources */,
+				99726AE9B8FE4AEEBB50D6A5 /* Inter_24pt-Black.ttf in Resources */,
+				E0231F44E44E420590F1691D /* Inter_24pt-BlackItalic.ttf in Resources */,
+				0F6D7435A4A6409FB039A78A /* Inter_24pt-Bold.ttf in Resources */,
+				CC6781B8C70441E2985B9A33 /* Inter_24pt-BoldItalic.ttf in Resources */,
+				5434105FA2AB4A26AD7B4B42 /* Inter_24pt-ExtraBold.ttf in Resources */,
+				E434DF25677D4012858ACF4E /* Inter_24pt-ExtraBoldItalic.ttf in Resources */,
+				926C590F669F4073BA85F269 /* Inter_24pt-ExtraLight.ttf in Resources */,
+				553067F5A5494E5E92D6AE9B /* Inter_24pt-ExtraLightItalic.ttf in Resources */,
+				ED305C74C04246FE84DBE96A /* Inter_24pt-Italic.ttf in Resources */,
+				B0058944EE5340A8B4D6ED16 /* Inter_24pt-Light.ttf in Resources */,
+				9F07544B5C1E44D982FEE5FD /* Inter_24pt-LightItalic.ttf in Resources */,
+				B5FBE17084EE4C50BCF7CA75 /* Inter_24pt-Medium.ttf in Resources */,
+				C50DDAC35B984DDC9B047F93 /* Inter_24pt-MediumItalic.ttf in Resources */,
+				0A7957CBFD6C4AF3AF40E027 /* Inter_24pt-Regular.ttf in Resources */,
+				1F092E29F5B14BE2B4A9E3CB /* Inter_24pt-SemiBold.ttf in Resources */,
+				ACAC0B768EDC4F8E97219ED0 /* Inter_24pt-SemiBoldItalic.ttf in Resources */,
+				00B2BFDA0234436799BD4BB4 /* Inter_24pt-Thin.ttf in Resources */,
+				50712144FD38441BA4DD7402 /* Inter_24pt-ThinItalic.ttf in Resources */,
+				B2FDC287BE1743EFB762BA78 /* Inter_28pt-Black.ttf in Resources */,
+				317071CDE37B4F29B7736B09 /* Inter_28pt-BlackItalic.ttf in Resources */,
+				DBAB4D9F5646445787B797EB /* Inter_28pt-Bold.ttf in Resources */,
+				51802F8CEDB442D39914C859 /* Inter_28pt-BoldItalic.ttf in Resources */,
+				7A9E445823224FE0B63D4FF3 /* Inter_28pt-ExtraBold.ttf in Resources */,
+				7008C5B8C5C14A6E9652E082 /* Inter_28pt-ExtraBoldItalic.ttf in Resources */,
+				6983413544254856B4B45998 /* Inter_28pt-ExtraLight.ttf in Resources */,
+				4A9CB8403BA7491BA83E5178 /* Inter_28pt-ExtraLightItalic.ttf in Resources */,
+				4FFD8E1DB4A746AFA9C4A353 /* Inter_28pt-Italic.ttf in Resources */,
+				0EAAB9D7880B4D508933C53E /* Inter_28pt-Light.ttf in Resources */,
+				FD2B4FF962C74D3FBFC03545 /* Inter_28pt-LightItalic.ttf in Resources */,
+				46508607101A4F609C615189 /* Inter_28pt-Medium.ttf in Resources */,
+				AF91C697BE324F4199FB8D15 /* Inter_28pt-MediumItalic.ttf in Resources */,
+				AC1CF9D05E234B02B1F01CBC /* Inter_28pt-Regular.ttf in Resources */,
+				2A4C3C5738C244CDAB09F3A4 /* Inter_28pt-SemiBold.ttf in Resources */,
+				2C376C1385B54D2E85538C6C /* Inter_28pt-SemiBoldItalic.ttf in Resources */,
+				37B2E0DF89434AD8823F00B0 /* Inter_28pt-Thin.ttf in Resources */,
+				07321349EECB4862B6EBC6D9 /* Inter_28pt-ThinItalic.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
